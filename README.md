@@ -24,4 +24,5 @@ Juego arcade para dos jugadores escrito en ensamblador x86 (16 bits) para MS-DOS
    link space;
    space.exe
 
-link video:
+link video español: https://youtu.be/IrUBMxO2zjg
+link video inglés: https://youtu.be/3BzmTCBN1_U
