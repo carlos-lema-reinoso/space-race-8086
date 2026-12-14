@@ -33,9 +33,15 @@ c:
 masm /a space.asm;
 link space;
 space.exe
-![Captura 1](https://github.com/user-attachments/assets/2d81deea-30bf-45a8-a1cf-e8869cf720a5)
 
-![Captura 2](https://github.com/user-attachments/assets/6a524cb4-a36f-46d2-9d6d-49f371188df1)
+## Capturas del juego
 
-![Captura 3](https://github.com/user-attachments/assets/1224b086-a959-488e-840d-73a8cb692b9d)
+### Menú Principal
+![Menú Principal de Space Race 8086](menu.png)
+
+### En Partida
+![Partida de Space Race 8086](game.png)
+
+### Fin de Partida (Game Over)
+![Pantalla de Game Over de Space Race 8086](gameover.png)
 
