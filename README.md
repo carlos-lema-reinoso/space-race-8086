@@ -28,8 +28,10 @@ Juego arcade para dos jugadores escrito en ensamblador x86 (16 bits) para MS-DOS
 1. Abre DOSBox, monta la carpeta donde está `space.asm` (junto con `MASM.EXE` y `LINK.EXE`) y ejecuta:
 
 ```bat
-mount c C:\ruta\de\tu\carpeta
+mount c c:\ruta\de\tu\carpeta
 c:
 masm /a space.asm;
 link space;
 space.exe
+<img width="640" height="430" alt="image" src="https://github.com/user-attachments/assets/2d81deea-30bf-45a8-a1cf-e8869cf720a5" />
+<img width="635" height="431" alt="image" src="https://github.com/user-attachments/assets/6a524cb4-a36f-46d2-9d6d-49f371188df1" />
