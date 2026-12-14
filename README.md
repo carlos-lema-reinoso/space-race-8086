@@ -35,8 +35,7 @@ link space;
 space.exe
 ```
 
-## Capturas del juego
-*(Nota: Las imágenes `menu.png`, `game.png` y `gameover.png` son capturas ilustrativas para este README; todos los gráficos del juego se dibujan directamente por código mediante interrupciones CGA `INT 10h` sin archivos externos.)*
+## Capturas ilustrativas del juego
 
 ### Menú Principal
 ![Menú Principal de Space Race 8086](https://github.com/carlos-lema-reinoso/space-race-8086/blob/main/menu.png?raw=true)
