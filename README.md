@@ -32,8 +32,10 @@ mount c c:\ruta\de\tu\carpeta
 c:
 masm /a space.asm;
 link space;
-space.exe´´´
-<img width="640" height="430" alt="image" src="https://github.com/user-attachments/assets/2d81deea-30bf-45a8-a1cf-e8869cf720a5" />
-<img width="635" height="431" alt="image" src="https://github.com/user-attachments/assets/6a524cb4-a36f-46d2-9d6d-49f371188df1" />
-<img width="631" height="420" alt="image" src="https://github.com/user-attachments/assets/1224b086-a959-488e-840d-73a8cb692b9d" />
+space.exe
+![Captura 1](https://github.com/user-attachments/assets/2d81deea-30bf-45a8-a1cf-e8869cf720a5)
+
+![Captura 2](https://github.com/user-attachments/assets/6a524cb4-a36f-46d2-9d6d-49f371188df1)
+
+![Captura 3](https://github.com/user-attachments/assets/1224b086-a959-488e-840d-73a8cb692b9d)
 
